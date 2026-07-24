@@ -1,3 +1,6 @@
+## Overview & Purpose
+Today I decided to practice using standard, open-source intelligence tools such as `crt.sh`, `nslookup`, and `WHOIS` to build a passive digital footprint profile. This exercise is entirely for self-practice, skill development, and building my technical portfolio.
+
 **Intelligence Assessment**: IBM  
 **Classification**: Passive OSINT Domain Footprint Assessment  
 **Date of Assessment**: July 23, 2026  
