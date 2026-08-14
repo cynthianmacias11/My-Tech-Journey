@@ -1,0 +1,49 @@
+# A project developed during my exploration of AI automation, Python, cybersecurity, and defensive automation. See the dedicated repository for the project.
+
+Imagine having an email address so old that it has appeared in multiple data leaks, has been exposed on the dark web several times, and is absolutely buried under years of spam and phishing emails.
+
+Thankfully, this was only a neglected burner account.
+
+So I had a thought: what if I built a script to automatically clean it up?
+
+Sentry started very small. During the initial testing stage, it would process only three emails at a time. Once I knew the basic automation worked, though, I became curious about something much more interesting:
+
+What if I introduced AI into the process?
+
+That's where the project started becoming a cybersecurity experiment rather than simply an email-cleanup script.
+
+I used what I remembered from my earlier AI Cyber Ops work with Anthropic, and Claude helped me rethink and improve my original script. One of the first major security lessons it gave me was about credential handling.
+
+My original approach involved credentials being directly accessible to the script (yea, yea I know). Claude pointed out why that was a bad idea and introduced me to using Windows environment variables instead:
+
+setx EMAIL_USER
+
+setx EMAIL_PASS
+
+The same principle applies to the API key. Instead of embedding sensitive credentials directly into source code, the script retrieves them from the environment.
+
+That was one of those moments where I realized I wasn't just writing Python anymore. I was starting to think about how the software itself should be secured.
+
+Then came another lesson that I found even more interesting:
+
+Don't blindly trust the AI.
+
+The model can be confident and still be wrong.
+
+That led me toward the idea of keeping a human in the loop. Sentry doesn't simply classify an email and make the result disappear without leaving evidence. It maintains a log.txt audit trail.
+
+Whenever the AI analyzes an email and classifies it as spam, phishing, or benign, Sentry records the classification, the model's stated rationale, and its confidence level.
+
+That gives me a record of what Sentry did during a session and, more importantly, gives me something I can go back and investigate.
+
+And honestly, that's where this project has become much more interesting to me.
+
+I'm now curious about why the AI makes the decisions it does, how classification behavior can be evaluated, and how an AI-assisted security system could be tuned without simply trusting whatever answer the model produces.
+
+Sentry started as:
+
+"I have 78,000 disgusting emails. Please make them go away."
+
+It has turned into an experiment in Python automation, email protocols, credential security, AI-assisted threat classification, logging, human oversight, and defensive cybersecurity.
+
+I may expand this entry as Sentry evolves, or document the first full run separately in my personal technical journal. Stay tuned.
