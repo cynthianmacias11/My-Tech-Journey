@@ -42,7 +42,7 @@ I'm now curious about why the AI makes the decisions it does, how classification
 
 Sentry started as:
 
-"I have 78,000 disgusting emails. Please make them go away."
+"I have 78,000 emails!! Please make them go away."
 
 It has turned into an experiment in Python automation, email protocols, credential security, AI-assisted threat classification, logging, human oversight, and defensive cybersecurity.
 
